@@ -41,7 +41,7 @@
 				</nav>
 
 				<!-- Wrapper -->
-					<section id="wrapper">
+					<section id="wrapper" style="background-image: url(images/background.png); background-size: contain; background-position: center;">
 						<header>
 							<div class="inner">
 								<h2>Our Project</h2>
@@ -62,6 +62,13 @@
 											tumor that develops in the lungs, trachea, or bronchi, depending on the site of origin. 
 											Risk factors for lung cancer vary, including smoking, long-term exposure to high concentrations of 
 											carcinogens, family history, and chronic lung disease.
+										</p>
+										<div style="display: flex; justify-content: center; align-items: center;">
+											<div style="width: 75%; height: 75%;" class="yellow-border">
+												<video src="videos/space.mp4" width="100%" height="100%" autoplay loop muted></video>
+											</div>
+										</div>
+										<p>
 											<br/>
 											<br/>
 											Currently, commonly used clinical treatments include surgical resection, radiotherapy, 
@@ -72,11 +79,18 @@
 											can target specific mutated genes (such as EGFR、ALK、ROS1) to inhibit, which is specific and 
 											reduces side effects (Yuan M., Huang L-L., Chen J-H., Wu J., & Xu Q., 2019). However, there are 
 											still many problems with this type of treatment limit:
-											<ol>
+											<ol class="yellow-border">
 												<li>Tumor cells are prone to secondary mutations, which lead to changes in drug binding sites and drug resistance.</li>
 												<li>Targeted drugs are only available for patients with specific mutations, and more than 70% of lung cancer patients cannot benefit from existing drugs.</li>
 												<li>Targeted therapy lacks long-term immune memory, and the disease is prone to recurrence once the drug is stopped or the tumor escapes mutation.</li>
 											</ol>
+										</p>
+
+										<p>
+											<figure class="image right">
+												<img src="images/Motive-pic.jpg" alt="" class="yellow-border"/>
+												<figcaption>Fig 1 Identification of apoptosis-inducing proteins in NK and NK-92 Exo. (Zhu et al., 2017)</figcaption>
+											</figure>
 											It can be seen that although targeted drug therapy can provide short-term inhibitory effects, it is still 
 											limited by genotype differences, drug resistance and recurrence. Recent studies have shown that the immune 
 											system plays a key role in tumor formation and treatment response. In addition to the direct attack of immune 
@@ -89,8 +103,9 @@
 											proteins, FasL and perforin, and has been shown to have cytotoxic effects on tumor cells. 
 											(Zhu, L., Kalimuthu, S., Gangadaran, P., Oh, J. M., Lee, H. W., Baek, S. H., Jeong, S. Y., Lee, S. W., Lee, 
 											J., & Ahn, B. C., 2017)
-											<br/>
-											<br/>
+										</p>
+
+										<p>
 											However, exosomes have limited directional properties, making it difficult to accurately deliver 
 											cargo to specific target cells, affecting the treatment effect. Therefore, we will use DNA origami. 
 											The structure, used as a high-precision nanocarrier combined with NK92-derived exosomes, can improve 
@@ -102,19 +117,20 @@
 									<section>
 										<h3 class="major">Design</h3>
 										<p>
+											<span class="image right"><img src="images/design1.png" alt="" class="yellow-border"/></span>
 											To construct a functionalized DNA origami nanostructure, we designed a triangular DNA plane 
 											incorporating three distinct functional DNA fragments. The M13mp18 (ssDNA, p7249) was used as 
 											the scaffold, and approximately 200 staple strands were designed using caDNAno to fold the scaffold 
-											into a planer equilateral triangle (~ 120 nm).In addition to the staple strands, three kind of 
+											into a planer equilateral triangle (~ 120 nm). 
+											<br/>
+											<br/>
+											In addition to the staple strands, three kind of 
 											specific DNA sequences were introduced: CD63 aptamer (targeting NK-92-drived exosomes) 
 											(Zhu, L., Kalimuthu, S., Gangadaran, P., Oh, J. M., Lee, H. W., Baek, S. H., Jeong, S. Y., Lee, 
 											S. W., Lee, J., & Ahn, B. C., 2017) , a MUC1 aptamer (targeting A549 cells) (Shahrad, S., Rajabi, 
 											M., Javadi, H., Karimi Zarchi, A. A., & Darvishi, M. H., 2022), and a DNA oligonucleotide designed 
 											for magnetic bead-based purification (Jingjing Ye, Josephine Teske, Ulrich Kemper, & Ralf Seidel., 2021).
 										</p>
-										<div class="row aln-center">
-											<div class="col-10" style="align-items:center;"><span class="image fit img-border"><img src="images/design1.png" alt="" /></span></div>
-										</div>
 										
 										<p>
 											The DNA origami folding reaction was performed in 1× TAE buffer supplemented with 10 mM MgCl<sub class="small-sub">2</sub>, 
@@ -125,18 +141,18 @@
 											pre-folded structure at 37°C for 2 hours to facilitate hybridization at designated overhand sites 
 											(Rothemund, P., 2006; Kielar, C., Yang, X., Xu, X., Zhu, S., Gorin, N., Grundmeier, G., Möser, C., 
 											Smith, D. M., & Keller, A., 2019).
-										</p>
-										<div class="row aln-center">
-											<div class="col-10"><span class="image fit img-border"><img src="images/design2.png" alt="" /></span></div>
-										</div>
-										<div class="row aln-center">
-											<div class="col-10"><span class="image fit img-border"><img src="images/design3.png" alt="" /></span></div>
-										</div>
-										<p>
+											<br/>
+											<br/>
 											The resulting structure consisted of a triangular DNA origami plane bearing seven single-stranded 
 											overhangs. Transmission electron microscopy (TEM) imaging confirmed the formation of uniform, 
 											equilateral triangular nanostructures, consistent with the origami design created in caDNAno.
 										</p>
+										<div class="row aln-center">
+											<div class="col-10"><span class="image fit img-border"><img src="images/design2.png" alt="" class="yellow-border"/></span></div>
+										</div>
+										<div class="row aln-center">
+											<div class="col-10"><span class="image fit img-border"><img src="images/design3.png" alt="" class="yellow-border"/></span></div>
+										</div>
 									</section>
 
 									<section>
@@ -149,7 +165,7 @@
 											experiments will be carried out. Future work can be further promoted and optimized in the following 
 											directions:
 										</p>
-										<ol>
+										<ol class="yellow-border">
 											<li>Purify exosomes from NK92 cell culture medium.</li>
 											<li>Establish a stable binding system between DNA origami and exosomes.</li>
 											<li>Evaluate the specific binding ability and cytotoxicity of the combined complex to A549 lung cancer cells.</li>

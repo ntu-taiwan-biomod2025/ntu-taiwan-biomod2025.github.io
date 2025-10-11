@@ -261,6 +261,7 @@ input, select, textarea {
 		font-weight: 700;
 		letter-spacing: 0.1em;
 		margin: 0 0 1em 0;
+		text-transform: uppercase;
 	}
 
 		h1 a, h2 a, h3 a, h4 a, h5 a, h6 a {
@@ -2428,7 +2429,7 @@ input, select, textarea {
 		}
 
 		.image.left, .image.right {
-			max-width: 40%;
+			max-width: 60%;
 		}
 
 			.image.left img, .image.right img {
@@ -3409,10 +3410,10 @@ input, select, textarea {
 				cursor: default;
 				display: inline-block;
 				font-size: 2em;
-				height: 2.25em;
+				height: 3.5em;
 				line-height: 2.25em;
 				text-align: center;
-				width: 2.25em;
+				width: 3.5em;
 			}
 
 		#banner h2 {
@@ -4164,7 +4165,50 @@ input, select, textarea {
 	font-size: 0.65em;
 }
 
-.img-border{
-	border: 5px solid #88feff;
+.yellow-border{
+	border: 5px solid #ffe964;
 }
 
+h2{
+	color: #ffe964;
+}
+
+.home-major {
+	display: inline-block;
+	vertical-align: middle;
+	padding-bottom: 0.5em;
+	border-bottom: solid 2px rgba(255, 255, 255, 0.125);
+	width: 10em;
+}
+
+.exp-major {
+	font-size: 1em;
+	display: inline-block;
+	vertical-align: middle;
+	padding-bottom: 0.5em;
+	border-bottom: solid 2px rgba(255, 255, 255, 0.125);
+	width: 15em;
+}
+
+p, caption {
+	text-align: justify;
+}
+
+.spaceship{
+	height: 3em;
+	width: 3em;
+}
+
+.title-major{
+	padding-bottom: 0em;
+	border-bottom: solid 2px rgba(255, 255, 255, 0.125);
+}
+
+.name{
+	font-size: 1.6em;
+	text-align: center;
+}
+
+.intro{
+	text-align: center;
+}
