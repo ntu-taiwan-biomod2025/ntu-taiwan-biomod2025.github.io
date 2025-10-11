@@ -41,11 +41,10 @@
 				</nav>
 
 				<!-- Wrapper -->
-					<section id="wrapper">
+					<section id="wrapper" style="background-image: url(images/background.png); background-size: contain; background-position: center;">
 						<header>
 							<div class="inner">
 								<h2>Experiment</h2>
-								<p></p>
 							</div>
 						</header>
 
@@ -53,7 +52,11 @@
 							<div class="wrapper">
 								<div class="inner">
 									<section>
-										<h3 class="major">Materials and Methods</h3>
+										<div style="display:flex; justify-content:center; width: 100%;" class="title-major">
+											<img src="images/spaceship.png" class="small-spaceship"/>
+											<h3>Materials and Methods</h3>
+											<img src="images/spaceship.png" class="small-spaceship"/>
+										</div>
 										<div style="display:flex; justify-content:center;">
 											<h3 class="exp-major">DNA Origami Assembly</h3>
 										</div>
@@ -162,32 +165,32 @@
 													<td colspan="2">Total volume: 100 μL</td>
 												</tr>
 												<tr>
-													<td colspan="2"><b>Saple</b></td>
+													<td colspan="2"><b>Staple</b></td>
 												</tr>
 												<tr>
-													<td>500 nM staple mixture (to 30 nM)</td>
+													<td class="align-left">500 nM staple mixture (to 30 nM)</td>
 													<td>6</td>
 												</tr>
 												<tr>
 													<td colspan="2"><b>Scaffold</b></td>
 												</tr>
 												<tr>
-													<td>100 nM M13mp18 scaffold (to 3 nM)</td>
+													<td class="align-left">100 nM M13mp18 scaffold (to 3 nM)</td>
 													<td>3</td>
 												</tr>
 												<tr>
 													<td colspan="2"><b>Buffer</b></td>
 												</tr>
 												<tr>
-													<td>10×TAE (to 1×)</td>
+													<td class="align-left">10×TAE (to 1×)</td>
 													<td>10</td>
 												</tr>
 												<tr>
-													<td>50 mM MgCl<sub class="small-sub">2</sub> (to 10 mM)</td>
+													<td class="align-left">50 mM MgCl<sub class="small-sub">2</sub> (to 10 mM)</td>
 													<td>20</td>
 												</tr>
 												<tr>
-													<td>ddH<sub class="small-sub">2</sub>O</td>
+													<td class="align-left">ddH<sub class="small-sub">2</sub>O</td>
 													<td>61</td>
 												</tr>
 												<tr>
@@ -255,28 +258,67 @@
 											rack for 1-3 mins and remove the supernatant. Repeat the washing step two more times.
 											<br/>
 											<br/>
-											Capture procedure: Capture strands were dissolved in pure water and adjusted the concentration to 
-											1 μM. 100 μL 1μM capture strand solution was added to the washed magnetic beads. The mixture was 
-											incubated for 1 h at room temperature while kept under constant rotation at 25 rpm. The coated 
-											beads were washed again three times with 250 µL WB to remove the unbound capture oligonucleotides. 
-											The washed beads were resuspended in 12.5 μL WB with 12.5 μL 20 nM DNA origami samples. 3.125 μL 
-											2μM competitor strand solution was also added, a ratio of 1:8 between competitor and capture 
-											strands (Figure 1). The mixture of capture strand-coated beads and DNA origami and competitor 
-											strands was incubated for 3 h at room temperature at constant rotation at 25 rpm. The beads 
-											were then pelleted by using the magnetic rack and the supernatant was sucked out for agarose 
-											gel electrophoresis analysis (Figure 2). The beads were then washed three times with 250 μL WB.
+											<ins>Capture procedure</ins>: <br/>
+											Capture strands were dissolved in pure water and adjusted the concentration to 1 μM. 
+											100 μL 1μM capture strand solution was added to the washed magnetic beads. The mixture was 
+											incubated for 1 h at room temperature while kept under constant rotation at 25 rpm 
+											(OH-800D, Yihder) (Figure 1).
 											<br/>
 											<br/>
-											Release procedure: To release the DNA origami from the capture beads, 
-											4 μM release strand solution (in 10 mM Tris–HCl, 1 mM EDTA, 6 mM MgCl2, and 300 mM NaCl) was 
-											added to the washed and pelleted beads at the same volume as the applied bead stock solution. 
-											The mixture was incubated for 3 h at room temperature at constant rotation at 25 rpm. 
-											Beads were then pelleted by the magnetic rack and the supernatant with release strands was 
-											analyzed by agarose gel electrophoresis (Figure 3).
+											The coated beads were washed again three times with 250 µL WB to remove the unbound capture 
+											oligonucleotides. The washed beads were resuspended in 12.5 μL WB with 12.5 μL 20 nM DNA origami 
+											samples. 3.125 μL 2μM competitor strand solution was also added, a ratio of 1:8 between competitor 
+											and capture strands (Figure 4). The mixture of capture strand-coated beads and DNA origami and 
+											competitor strands was incubated for 3 h at room temperature at constant rotation at 25 rpm 
+											(OH-800D, Yihder) (Figure 2). The beads were then pelleted by using the magnetic rack and the 
+											supernatant was sucked out for agarose gel electrophoresis analysis (Figure 5). The beads were 
+											then washed three times with 250 μL WB.
 										</p>
+										<div class="row aln-center">
+											<div class="col-10">
+												<figure class="image fit">
+													<img src="images/Sequential Pull-Down Purification1.png" alt="" class="yellow-border"/>
+													<figcaption>
+														<b style="color: #ffe964;">Figure 1. Scheme of capture strands binding to beads.</b>
+														Biotin-modified capture strands were first bound to streptavidin-coated magnetic beads.
+													</figcaption>
+												</figure>
+											</div>
+										</div>
+										<div class="row aln-center">
+											<div class="col-10">
+												<figure class="image fit">
+													<img src="images/Sequential Pull-Down Purification2.png" alt="" class="yellow-border"/>
+													<figcaption>
+														<b style="color: #ffe964;">Figure 2. Capture procedure.</b> 
+														The capture-coated beads captured DNA origami through purification strand with competitor strands applied.
+													</figcaption>
+												</figure>
+											</div>
+										</div>
+										<p>
+											<ins>Release procedure</ins>: <br/>
+											To release the DNA origami from the capture beads, 4 μM release strand solution (in 10 mM Tris–HCl, 
+											1 mM EDTA, 6 mM MgCl<sub class="small-sub">2</sub>, and 300 mM NaCl) was added to the washed and 
+											pelleted beads at the same volume as the applied bead stock solution. The mixture was incubated for 
+											3 h at room temperature at constant rotation at 25 rpm (OH-800D, Yihder) (Figure 3). 
+											Beads were then pelleted by the magnetic rack and the supernatant with release strands was analyzed 
+											by agarose gel electrophoresis (Figure 6).
+										</p>
+										<div class="row aln-center">
+											<div class="col-10">
+												<figure class="image fit">
+													<img src="images/Sequential Pull-Down Purification3.png" alt="" class="yellow-border"/>
+													<figcaption>
+														<b style="color: #ffe964;">Figure 3. Release procedure.</b> 
+														Purified DNA origami was released from capture beads after release strands were applied.
+													</figcaption>
+												</figure>
+											</div>
+										</div>
 										<table class="alt">
 											<caption>
-												<b>Table 3. DNA oligonucleotide sequences used in the sequential pull-down purification. </b>
+												<b>Table 3. DNA oligonucleotide sequences used in the sequential pull-down purification.</b> 
 												Sequences are provided in the 5' to 3' direction.
 											</caption>
 											<tbody>
@@ -299,10 +341,283 @@
 												</tr>
 											</tfoot>
 										</table>
+										<div class="row aln-center">
+											<div class="col-6">
+												<figure class="image fit">
+													<img src="images/Figure 4.jpg" alt="" class="yellow-border"/>
+													<figcaption>
+														<b style="color: #ffe964;">Figure 4. Scheme of the capture beads and DNA origami mixture in capture procedure.</b>
+													</figcaption>
+												</figure>
+											</div>
+										</div>
+										<div class="row aln-center">
+											<div class="col-10">
+												<figure class="image fit">
+													<img src="images/Figure 5.jpg" alt="" class="yellow-border"/>
+													<figcaption>
+														<b style="color: #ffe964;">Figure 5. Scheme of the use of the magnetic rack.</b>
+														The supernatant was sucked out while the tubes remained on the rack. The supernatant was used for AGE analysis.
+													</figcaption>
+												</figure>
+											</div>
+										</div>
+										<div class="row aln-center">
+											<div class="col-10">
+												<figure class="image fit">
+													<img src="images/Figure 6.jpg" alt="" class="yellow-border"/>
+													<figcaption>
+														<b style="color: #ffe964;">Figure 6. Scheme of steps in release procedure.</b>
+														After 25 μL 4 μM release strand solution was added to the beads and the mixture was 
+														incubated for 3 h, beads were placed on the magnetic rack and the supernatant was used 
+														for AGE analysis.
+													</figcaption>
+												</figure>
+											</div>
+										</div>
 									</section>
 
 									<section>
-										
+										<div style="display:flex; justify-content:center; width: 100%;" class="title-major">
+											<img src="images/spaceship.png" class="small-spaceship"/>
+											<h3>Materials and Methods</h3>
+											<img src="images/spaceship.png" class="small-spaceship"/>
+										</div>
+										<div style="display:flex; justify-content:center;">
+											<h3 class="exp-major">DNA Origami Assembly and Purification Checked by Gel Electrophoresis</h3>
+										</div>
+										<p>
+											From lane 2 to lane 7, scaffolds with different preservation time were tested. The gel 
+											electrophoresis result has shown that all of the folded scaffolds were still in a good situation 
+											for further DNA origami assembly because each of them had a clear band that lined in a line 
+											(Figure 7). From lane 8 to 10, the same staple samples with different folded or purified condition 
+											were tested. For the unpurified staple samples, bands could clearly be seen at the bottom, while 
+											the band was nearly disappeared after the staple sample was purified (Figure 7). This suggested 
+											that Amicon Ultra-0.5 mL Centrifugal Filters with 100 kDa MWCO could successfully purify excess 
+											staple strands. From lane 11 to 13, DNA origami assembly was tested. Compare the unfolded DNA sample 
+											with the folded DNA origami samples, the upper bands of the folded ones were seen to have a downward 
+											shift (Figure 7). This suggested that the change of DNA structure might occur, implying a possible 
+											DNA origami structure assembly. In this group, we could also see bands at the bottom of the 
+											unpurified samples while the band at the bottom of the purified DNA origami samples disappeared. 
+											The result of gel electrophoresis showed that we possibly completed DNA origami folding and our 
+											purification methods could successfully remove excess staple strands, hence gaining the higher 
+											purity of DNA origami sample. To confirm the DNA origami structure, we further took TEM imaging.
+										</p>
+										<table class="alt">
+											<caption>
+												<b>Table 4. DNA origami assembly and purification test.</b> 
+												Sc refers to scaffolds; St refers to staples. Different folded or purified condition were tested.
+											</caption>
+											<tbody>
+												<tr>
+													<td>Lane</td>
+													<td>Sample name</td>
+													<td>Folded</td>
+													<td>Purified</td>
+												</tr>
+												<tr>
+													<td>1</td>
+													<td>1kb ladder</td>
+													<td>-</td>
+													<td>-</td>
+												</tr>
+												<tr>
+													<td>2</td>
+													<td>(5/20) Sc</td>
+													<td>X</td>
+													<td>X</td>
+												</tr>
+												<tr>
+													<td>3</td>
+													<td>(5/20) Sc</td>
+													<td>O</td>
+													<td>X</td>
+												</tr>
+												<tr>
+													<td>4</td>
+													<td>(1/20) Sc</td>
+													<td>O</td>
+													<td>O</td>
+												</tr>
+												<tr>
+													<td>5</td>
+													<td>(3/20) Sc</td>
+													<td>O</td>
+													<td>O</td>
+												</tr>
+												<tr>
+													<td>6</td>
+													<td>(4/20) Sc</td>
+													<td>O</td>
+													<td>O</td>
+												</tr>
+												<tr>
+													<td>7</td>
+													<td>(5/20) Sc</td>
+													<td>O</td>
+													<td>O</td>
+												</tr>
+												<tr>
+													<td>8</td>
+													<td>Staples (St)</td>
+													<td>X</td>
+													<td>X</td>
+												</tr>
+												<tr>
+													<td>9</td>
+													<td>St</td>
+													<td>O</td>
+													<td>X</td>
+												</tr>
+												<tr>
+													<td>10</td>
+													<td>St</td>
+													<td>O</td>
+													<td>O</td>
+												</tr>
+												<tr>
+													<td>11</td>
+													<td>Sc+St</td>
+													<td>X</td>
+													<td>X</td>
+												</tr>
+												<tr>
+													<td>12</td>
+													<td>Sc+St</td>
+													<td>O</td>
+													<td>X</td>
+												</tr>
+												<tr>
+													<td>13</td>
+													<td>Sc+St</td>
+													<td>O</td>
+													<td>O</td>
+												</tr>
+											</tbody>
+											<tfoot>
+												<tr>
+													<td colspan="5"></td>
+												</tr>
+											</tfoot>
+										</table>
+										<div class="row aln-center">
+											<div class="col-10">
+												<figure class="image fit">
+													<img src="images/Figure 7 .jpg" alt="" class="yellow-border"/>
+													<figcaption>
+														<b style="color: #ffe964;">Figure 7. DNA origami assembly and purification test.</b> 
+														Lane 1 was the marker of 1 kb DNA ladder. All of the folded scaffolds were still in a 
+														good situation for further DNA origami assembly. Amicon Ultra-0.5 mL Centrifugal 
+														Filters with 100 kDa MWCO could successfully purify excess staple strands. 
+														The band shift of folded DNA origami samples have shown a possible DNA origami 
+														structure assembly.
+													</figcaption>
+												</figure>
+											</div>
+										</div>
+										<div style="display:flex; justify-content:center;">
+											<h3 class="exp-major">TEM imaging</h3>
+										</div>
+										<p>
+											30 nM DNA origami samples were fixed on the TEM grids with 2 % uranyl acetate (UA) 
+											negatively-stained. The grids were later examined by TEM under 15000× (Figure 8). Several 
+											triangular DNA origami nanostructures were seen. The DNA origami structure was shown in an intact 
+											planer equilateral triangle (Figure 5-red circle). The length of each side of the triangle was 
+											approximately 100 nm.
+										</p>
+										<div class="row aln-center">
+											<div class="col-8">
+												<figure class="image fit">
+													<img src="images/Figure 8.jpg" alt="" class="yellow-border"/>
+													<figcaption>
+														<b style="color: #ffe964;">Figure 8. DNA origami samples under TEM image (15000×).</b>  
+														The red circles were planer equilateral triangular DNA origami structure. 
+														The length of each side of the triangle was approximately 100 nm.
+													</figcaption>
+												</figure>
+											</div>
+										</div>
+										<div style="display:flex; justify-content:center;">
+											<h3 class="exp-major">Sequential pull-down purification by magnetic beads</h3>
+										</div>
+										<p>
+											Biotin-modified capture strands were first bound to streptavidin-coated magnetic beads. 
+											After capture strands binding to the beads, the supernatant was collected (B) and analyzed by 
+											agarose gel electrophoresis (AGE). The beads were then washed and the supernatant the first-time 
+											wash was also collected (W1). The AGE result showed that nearly no bands could be seen, indicating 
+											capture strands might almost bound on the beads (Figure 9). Later, DNA origami samples were added 
+											to the capture-coated beads. After incubation, the supernatant was collected (C) for AGE analysis 
+											in order to check whether origami was captured by beads. However, a bright band was shown in the 
+											sample C, which meant some DNA origami had not been captured through the capture step (Figure 9). 
+											While compare with 10 nM DNA origami sample without carrying out sequential pull-down purification 
+											(U), which was the same molar concentration as the origami sample added in the capture step, the 
+											sample C had a flatter and a little bit darker band than the sample U, showing decrease of DNA 
+											origami; in other words, some DNA origami had been captured by beads. Finally, release strand 
+											solution was added and the supernatant was collected after incubation (R) to see whether DNA origami 
+											was released from the capture beads. From the result of AGE, a dark but still clear band could be 
+											seen in the sample R (Figure 9). This suggested there were DNA origami samples released from capture 
+											beads, ensuring that some DNA origami was truly bound on the beads in the capture step and the 
+											purified DNA origami sample was gained after the release step. Though the recovery yield of DNA 
+											origami could still be improved, we got a preliminary success in sequential pull-down purification. 
+											This purification method could further be used to purify NK-92 cell exosome by our DNA origami with 
+											functional aptamers specifically binding to exosome and then purifying through sequential pull-down 
+											reactions.
+										</p>
+										<table class="alt">
+											<caption>
+												<b>Table 5. The supernatant collected in sequential pull-down reactions.</b> 
+											</caption>
+											<tbody>
+												<tr>
+													<td>Name</td>
+													<td class="align-left">Sample content</td>
+												</tr>
+												<tr>
+													<td>L</td>
+													<td class="align-left">1kb DNA ladder</td>
+												</tr>
+												<tr>
+													<td>U</td>
+													<td class="align-left">10nM DNA origami sample</td>
+												</tr>
+												<tr>
+													<td>B</td>
+													<td class="align-left">Supernatant after the step of capture strands binding to beads</td>
+												</tr>
+												<tr>
+													<td>W1</td>
+													<td class="align-left">Supernatant of the first time washing the capture-coated beads</td>
+												</tr>
+												<tr>
+													<td>C</td>
+													<td class="align-left">Supernatant after the step of origami being captured</td>
+												</tr>
+												<tr>
+													<td>R</td>
+													<td class="align-left">Supernatant after the release step</td>
+												</tr>
+											</tbody>
+											<tfoot>
+												<tr>
+													<td colspan="5"></td>
+												</tr>
+											</tfoot>
+										</table>
+										<div class="row aln-center">
+											<div class="col-10">
+												<figure class="image fit">
+													<img src="images/Figure 9.jpg" alt="" class="yellow-border"/>
+													<figcaption>
+														<b style="color: #ffe964;">Figure 9. Sequential pull-down purification.</b>  
+														Compare with 10 nM DNA origami sample without carrying out sequential pull-down 
+														purification (U), the sample C had a flatter and a little bit darker band than the 
+														sample U, showing some DNA origami had been captured by beads. A dark but still clear 
+														band could be seen in the sample R. This suggested some DNA origami was released from 
+														capture beads, therefore gaining purified DNA origami sample.
+													</figcaption>
+												</figure>
+											</div>
+										</div>
 									</section>
 								</div>
 							</div>
@@ -313,7 +628,11 @@
 					<section id="footer">
 						<div class="inner">
 							<section>
-								<h3 class="major">Reference</h3>
+								<div style="display:flex; justify-content:center; width: 100%;" class="title-major">
+									<img src="images/spaceship.png" class="small-spaceship"/>
+									<h3>Reference</h3>
+									<img src="images/spaceship.png" class="small-spaceship"/>
+								</div>
 								<ol>
 									<li>
 										Kielar, C., Xin, Y., Xu, X., Zhu, S., Gorin, N., Grundmeier, G., Möser, C., Smith, D. M., & Keller, A. (2019). 
